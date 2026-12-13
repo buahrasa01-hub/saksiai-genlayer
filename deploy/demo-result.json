@@ -1,0 +1,13 @@
+{
+  "amount_idr": 450000,
+  "claim": "I paid Rp450.000 for 10kg rice on 10 Dec. The seller confirmed payment in chat but never shipped and stopped replying. Evidence page shows the payment confirmation.",
+  "claimant": "0xD4904910DeB7bBE180358d71993Fe0D9A51a6592",
+  "confidence": 80,
+  "evidence_url": "https://example.com/",
+  "id": 1,
+  "reasoning": "The provided public evidence page contains only generic domain disclaimer text and does not contain any information about the payment, shipment, or communications, so it does not support either party's claim.",
+  "respondent": "Toko Berkah (respondent demo)",
+  "status": "resolved",
+  "title": "Paid invoice, goods never shipped",
+  "verdict": "insufficient"
+}

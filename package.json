@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^2.2.0"},"description":"SaksiAI — on-chain dispute mediator for Indonesian micro-businesses, built on GenLayer Intelligent Contracts","license":"MIT","name":"saksiai-genlayer","scripts":{"demo":"node deploy/demo.mjs","deploy":"node deploy/deploy.mjs"},"type":"module","version":"1.0.0"}

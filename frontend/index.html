@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SaksiAI — Mediator Sengketa UMKM di GenLayer</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;background:#0f1220;color:#eef}h1{color:#ffd166}.card{background:#1a1f3a;border-radius:12px;padding:1rem;margin:1rem 0}code{color:#8be9fd}input,textarea{width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #444;background:#11162e;color:#eef}button{background:#ffd166;border:0;padding:.7rem 1.2rem;border-radius:8px;font-weight:700;cursor:pointer}</style></head>
+<body><h1>⚖️ SaksiAI</h1>
+<p>Mediator sengketa UMKM Indonesia di atas <b>GenLayer Intelligent Contract</b>. Penggugat mengajukan kasus + tautan bukti publik; validator mengambil halaman bukti, LLM menimbang klaim, dan konsensus Optimistic Democracy menyimpan putusan yang bisa dicek siapa pun.</p>
+<div class="card"><h3>Ajukan kasus</h3>
+<input id="respondent" placeholder="Nama tergugat"><input id="title" placeholder="Judul kasus">
+<textarea id="claim" placeholder="Ceritakan klaim Anda (min 20 karakter)"></textarea>
+<input id="evidence" placeholder="https://tautan-bukti-publik"><input id="amount" type="number" placeholder="Nominal sengketa (Rp)">
+<button onclick="alert('Hubungkan wallet GenLayer Studio untuk mengirim transaksi create_case ke kontrak SaksiAI.')">Kirim kasus</button></div>
+<div class="card"><h3>Cara kerja</h3><ol><li><code>create_case</code> menyimpan klaim + URL bukti.</li>
+<li><code>resolve_case</code>: validator fetch bukti, LLM memutus, validator lain memverifikasi putusan secara independen (partial field matching).</li>
+<li><code>get_case</code> membaca putusan: claimant / respondent / split / insufficient + alasan + confidence.</li></ol>
+<p>Tidak ada dana yang ditahan kontrak — putusan adalah referensi publik anti-ubah untuk kedua pihak dan komunitasnya.</p></div>
+</body></html>
